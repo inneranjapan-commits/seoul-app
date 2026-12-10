@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-09T05:35:31.357Z",
+  "generatedAt": "2026-12-10T09:33:06.864Z",
   "events": [
+    {
+      "EVENT_NM": "首尔之光DDP 2026冬季",
+      "EVENT_PERIOD": "2026-12-17~2026-12-31",
+      "EVENT_URL": ""
+    },
     {
       "EVENT_NM": "2026~2027 SEOUL ON ICE（首尔广场滑冰场）",
       "EVENT_PERIOD": "2026-12-18~2027-02-09",
